@@ -1,37 +1,14 @@
 {
-  "week": "2026-W47",
-  "generated_at": "2026-11-16T05:50:51.268152+00:00",
+  "week": "2026-W48",
+  "generated_at": "2026-11-23T06:55:34.775520+00:00",
   "stats": {
     "tracked": 49,
-    "open": 7,
-    "urgent": 7,
-    "pending": 42,
+    "open": 6,
+    "urgent": 6,
+    "pending": 43,
     "sources": 8
   },
   "conferences": [
-    {
-      "name": "CVPR",
-      "acronym": "CVPR",
-      "edition": "2027",
-      "url": "https://cvpr.thecvf.com/Conferences/2027",
-      "submission_deadline": "2026-11-16",
-      "abstract_deadline": "2026-11-10",
-      "deadline_text": "",
-      "city": "Seattle, WA, United States",
-      "venue": "",
-      "dates": "June 22-25, 2027",
-      "start_date": null,
-      "field": "AI",
-      "rank": "CCF A / CORE A* / THCPL A",
-      "relevance": "醫學影像視覺",
-      "source_id": "ccf_core_ai",
-      "status": "open",
-      "typical_month": "",
-      "note": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
-      "tier": "core",
-      "_next_deadline": "2026-11-10",
-      "_days_left": -6
-    },
     {
       "name": "NAACL",
       "acronym": "NAACL",
@@ -53,7 +30,7 @@
       "note": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
       "tier": "core",
       "_next_deadline": "2026-12-23",
-      "_days_left": 37
+      "_days_left": 30
     },
     {
       "name": "ACL",
@@ -76,7 +53,7 @@
       "note": "Annual Meeting of the Association for Computational Linguistics",
       "tier": "core",
       "_next_deadline": "2027-01-04",
-      "_days_left": 49
+      "_days_left": 42
     },
     {
       "name": "IJCAI",
@@ -99,7 +76,7 @@
       "note": "International Joint Conference on Artificial Intelligence",
       "tier": "core",
       "_next_deadline": "2027-01-04",
-      "_days_left": 49
+      "_days_left": 42
     },
     {
       "name": "SAEM Annual Meeting",
@@ -122,7 +99,7 @@
       "note": "研究摘要 1/5 截止；Didactics 與 Innovations 等其他投稿軌在 2026 年 9 月就截止，需分開注意。",
       "tier": "core",
       "_next_deadline": "2027-01-05",
-      "_days_left": 50
+      "_days_left": 43
     },
     {
       "name": "ICML",
@@ -145,7 +122,7 @@
       "note": "International Conference on Machine Learning",
       "tier": "core",
       "_next_deadline": "2027-01-14",
-      "_days_left": 59
+      "_days_left": 52
     },
     {
       "name": "SIGIR",
@@ -157,7 +134,7 @@
       "deadline_text": "",
       "city": "San Jose, California, USA",
       "venue": "",
-      "dates": "July 18-24, 2027",
+      "dates": "July 20-22, 2027",
       "start_date": null,
       "field": "DB",
       "rank": "CCF A / CORE A* / THCPL A",
@@ -168,7 +145,7 @@
       "note": "International Conference on Research on Development in Information Retrieval",
       "tier": "other",
       "_next_deadline": "2027-01-14",
-      "_days_left": 59
+      "_days_left": 52
     },
     {
       "name": "AAAI",
@@ -534,6 +511,29 @@
       "status": "not_announced",
       "typical_month": "May",
       "note": "ACM Conference on Computer Supported Cooperative Work and Social Computing",
+      "tier": "core",
+      "_next_deadline": null,
+      "_days_left": null
+    },
+    {
+      "name": "CVPR",
+      "acronym": "CVPR",
+      "edition": "2027 (最近一屆)",
+      "url": "https://cvpr.thecvf.com/Conferences/2027",
+      "submission_deadline": null,
+      "abstract_deadline": null,
+      "deadline_text": "下一屆尚未公布；上一屆截稿 2026-11-16",
+      "city": "",
+      "venue": "",
+      "dates": "",
+      "start_date": null,
+      "field": "AI",
+      "rank": "CCF A / CORE A* / THCPL A",
+      "relevance": "醫學影像視覺",
+      "source_id": "ccf_core_ai",
+      "status": "not_announced",
+      "typical_month": "November",
+      "note": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
       "tier": "core",
       "_next_deadline": null,
       "_days_left": null
@@ -1162,8 +1162,8 @@
       "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference",
       "status": "ok",
       "found": 10,
-      "accepted": 5,
-      "notes": "5 awaiting next-edition announcement"
+      "accepted": 4,
+      "notes": "6 awaiting next-edition announcement"
     },
     {
       "source_id": "ccf_data_mining",
