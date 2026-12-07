@@ -1,11 +1,11 @@
 {
-  "week": "2026-W49",
-  "generated_at": "2026-11-30T07:28:33.513931+00:00",
+  "week": "2026-W50",
+  "generated_at": "2026-12-07T07:24:42.429848+00:00",
   "stats": {
     "tracked": 49,
-    "open": 6,
-    "urgent": 6,
-    "pending": 43,
+    "open": 7,
+    "urgent": 7,
+    "pending": 42,
     "sources": 8
   },
   "conferences": [
@@ -30,7 +30,7 @@
       "note": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
       "tier": "core",
       "_next_deadline": "2026-12-23",
-      "_days_left": 23
+      "_days_left": 16
     },
     {
       "name": "ACL",
@@ -53,7 +53,7 @@
       "note": "Annual Meeting of the Association for Computational Linguistics",
       "tier": "core",
       "_next_deadline": "2027-01-04",
-      "_days_left": 35
+      "_days_left": 28
     },
     {
       "name": "IJCAI",
@@ -76,7 +76,7 @@
       "note": "International Joint Conference on Artificial Intelligence",
       "tier": "core",
       "_next_deadline": "2027-01-04",
-      "_days_left": 35
+      "_days_left": 28
     },
     {
       "name": "SAEM Annual Meeting",
@@ -99,7 +99,7 @@
       "note": "研究摘要 1/5 截止；Didactics 與 Innovations 等其他投稿軌在 2026 年 9 月就截止，需分開注意。",
       "tier": "core",
       "_next_deadline": "2027-01-05",
-      "_days_left": 36
+      "_days_left": 29
     },
     {
       "name": "ICML",
@@ -122,7 +122,7 @@
       "note": "International Conference on Machine Learning",
       "tier": "core",
       "_next_deadline": "2027-01-14",
-      "_days_left": 45
+      "_days_left": 38
     },
     {
       "name": "SIGIR",
@@ -145,7 +145,30 @@
       "note": "International Conference on Research on Development in Information Retrieval",
       "tier": "other",
       "_next_deadline": "2027-01-14",
-      "_days_left": 45
+      "_days_left": 38
+    },
+    {
+      "name": "MICCAI",
+      "acronym": "MICCAI",
+      "edition": "2027",
+      "url": "https://conferences.miccai.org/2027/en/",
+      "submission_deadline": "2027-02-25",
+      "abstract_deadline": "2027-02-11",
+      "deadline_text": "",
+      "city": "Auckland, New Zealand",
+      "venue": "",
+      "dates": "September 28-30, 2027",
+      "start_date": null,
+      "field": "MX",
+      "rank": "CCF B / CORE A / THCPL B",
+      "relevance": "醫學影像 AI",
+      "source_id": "ccf_clinical_ai",
+      "status": "open",
+      "typical_month": "",
+      "note": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+      "tier": "core",
+      "_next_deadline": "2027-02-11",
+      "_days_left": 66
     },
     {
       "name": "AAAI",
@@ -884,29 +907,6 @@
       "_days_left": null
     },
     {
-      "name": "MICCAI",
-      "acronym": "MICCAI",
-      "edition": "2026 (最近一屆)",
-      "url": "https://conferences.miccai.org/2026/en/IMPORTANT-DATES.html",
-      "submission_deadline": null,
-      "abstract_deadline": null,
-      "deadline_text": "下一屆尚未公布；上一屆截稿 2026-02-26",
-      "city": "",
-      "venue": "",
-      "dates": "",
-      "start_date": null,
-      "field": "MX",
-      "rank": "CCF B / CORE A / THCPL B",
-      "relevance": "醫學影像 AI",
-      "source_id": "ccf_clinical_ai",
-      "status": "not_announced",
-      "typical_month": "February",
-      "note": "International Conference on Medical Image Computing and Computer Assisted Intervention",
-      "tier": "core",
-      "_next_deadline": null,
-      "_days_left": null
-    },
-    {
       "name": "ML4H Symposium (Machine Learning for Health)",
       "acronym": "ML4H",
       "edition": "2026",
@@ -1144,8 +1144,8 @@
       "url": "https://raw.githubusercontent.com/ccfddl/ccf-deadlines/main/conference",
       "status": "ok",
       "found": 4,
-      "accepted": 0,
-      "notes": "4 awaiting next-edition announcement"
+      "accepted": 1,
+      "notes": "3 awaiting next-edition announcement"
     },
     {
       "source_id": "ccf_health_hci",
