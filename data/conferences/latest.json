@@ -1,6 +1,6 @@
 {
-  "week": "2026-W51",
-  "generated_at": "2026-12-14T13:28:39.706021+00:00",
+  "week": "2026-W52",
+  "generated_at": "2026-12-21T04:58:19.159083+00:00",
   "stats": {
     "tracked": 49,
     "open": 7,
@@ -30,7 +30,7 @@
       "note": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
       "tier": "core",
       "_next_deadline": "2026-12-23",
-      "_days_left": 9
+      "_days_left": 2
     },
     {
       "name": "ACL",
@@ -53,7 +53,7 @@
       "note": "Annual Meeting of the Association for Computational Linguistics",
       "tier": "core",
       "_next_deadline": "2027-01-04",
-      "_days_left": 21
+      "_days_left": 14
     },
     {
       "name": "IJCAI",
@@ -76,7 +76,7 @@
       "note": "International Joint Conference on Artificial Intelligence",
       "tier": "core",
       "_next_deadline": "2027-01-04",
-      "_days_left": 21
+      "_days_left": 14
     },
     {
       "name": "SAEM Annual Meeting",
@@ -99,7 +99,7 @@
       "note": "研究摘要 1/5 截止；Didactics 與 Innovations 等其他投稿軌在 2026 年 9 月就截止，需分開注意。",
       "tier": "core",
       "_next_deadline": "2027-01-05",
-      "_days_left": 22
+      "_days_left": 15
     },
     {
       "name": "ICML",
@@ -122,7 +122,7 @@
       "note": "International Conference on Machine Learning",
       "tier": "core",
       "_next_deadline": "2027-01-14",
-      "_days_left": 31
+      "_days_left": 24
     },
     {
       "name": "SIGIR",
@@ -145,7 +145,7 @@
       "note": "International Conference on Research on Development in Information Retrieval",
       "tier": "other",
       "_next_deadline": "2027-01-14",
-      "_days_left": 31
+      "_days_left": 24
     },
     {
       "name": "MICCAI",
@@ -168,7 +168,7 @@
       "note": "International Conference on Medical Image Computing and Computer Assisted Intervention",
       "tier": "core",
       "_next_deadline": "2027-02-11",
-      "_days_left": 59
+      "_days_left": 52
     },
     {
       "name": "AAAI",

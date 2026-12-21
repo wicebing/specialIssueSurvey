@@ -6,17 +6,17 @@
 
 ## 最新週報
 
-[2026-W51 週報](reports/2026-W51.md)
+[2026-W52 週報](reports/2026-W52.md)
 
-- 確認開放投稿：327 筆
-- 其中有明確截稿日：228 筆
-- 本週新出現：2 筆
+- 確認開放投稿：318 筆
+- 其中有明確截稿日：220 筆
+- 本週新出現：1 筆
 
 ## 會議投稿截止日
 
 另一份每週更新的清單，列出頂尖會議的**截稿日、舉辦城市與會議日期**。
 
-[2026-W51 會議截稿週報](reports/conferences/2026-W51.md)
+[2026-W52 會議截稿週報](reports/conferences/2026-W52.md)
 
 ```powershell
 .\.venv\Scripts\python -m scripts.fetch_conferences
@@ -32,6 +32,7 @@
 
 ## 歷史週報
 
+- [2026-W52 週報](reports/2026-W52.md)
 - [2026-W51 週報](reports/2026-W51.md)
 - [2026-W50 週報](reports/2026-W50.md)
 - [2026-W49 週報](reports/2026-W49.md)
